@@ -81,6 +81,10 @@ On Windows, activate the environment with:
 
 The dependency manifest and database bootstrap/migration instructions should be added to the repository as the setup process is standardised.
 
+## Automated checks
+
+GitHub Actions currently installs the declared dependencies, compiles the Python sources, and verifies that the FastAPI application imports with CI-only configuration. A database-backed functional test suite is still to be added.
+
 ## API documentation
 
 When the server is running, FastAPI exposes interactive API documentation at:
