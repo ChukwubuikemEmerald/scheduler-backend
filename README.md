@@ -65,6 +65,14 @@ source .venv/bin/activate
 uvicorn main:app --reload
 ```
 
+To let an Android emulator or another device on your LAN reach the development server, bind it to all interfaces (restrict access with your firewall):
+
+```bash
+uvicorn main:app --host 0.0.0.0 --port 8000 --reload
+```
+
+The Flutter client accepts its API address through `--dart-define=API_BASE_URL=...`.
+
 On Windows, activate the environment with:
 
 ```powershell
