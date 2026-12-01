@@ -49,7 +49,7 @@ The API returns a conflict response when a course code violates the database uni
 The application reads configuration from environment variables (and a local `.env` file):
 
 ```env
-DATABASE_URL=your_database_connection_string
+DATABASE_URL=postgresql+psycopg://username:password@localhost:5432/student_scheduler
 SECRET_KEY=replace_with_a_long_random_secret
 ```
 
